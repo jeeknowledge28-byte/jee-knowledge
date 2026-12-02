@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#12315b">
+<title>JEE KNOWLEDGE — Free AI JEE Learning</title>
+<style>
+:root{--navy:#12315b;--blue:#2563eb;--pale:#eff6ff;--ink:#17243a;--muted:#64748b;--line:#e2e8f0;--bg:#f7f9fc;--green:#0f9f6e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.nav{max-width:1120px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;font-size:20px;letter-spacing:-.6px;color:var(--navy)}.brand span{color:var(--blue)}nav{display:flex;gap:20px;align-items:center}nav a{color:#475569;text-decoration:none;font-weight:600;font-size:14px}nav a:hover{color:var(--blue)}.pill{background:#dcfce7;color:#166534;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:800}
+main{max-width:1120px;margin:auto;padding:28px 22px 60px}.hero{background:linear-gradient(120deg,#102b50,#1d4d83);color:white;border-radius:22px;padding:42px;display:grid;grid-template-columns:1.3fr .7fr;gap:25px;align-items:center;overflow:hidden}.eyebrow{color:#bfdbfe;text-transform:uppercase;font-size:12px;font-weight:800;letter-spacing:1.5px}.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.08;letter-spacing:-1.8px;margin:12px 0}.hero p{color:#dbeafe;max-width:570px}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.btn{border:0;border-radius:10px;padding:11px 16px;font-weight:750;cursor:pointer;font-size:14px}.primary{background:var(--blue);color:white}.primary:hover{background:#1d4ed8}.light{background:#fff;color:var(--navy)}.outline{background:#fff;border:1px solid var(--line);color:var(--ink)}.hero-art{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:24px;min-height:210px;display:flex;flex-direction:column;justify-content:center;gap:12px}.art-row{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.12);padding:12px;border-radius:12px}.art-icon{width:38px;height:38px;display:grid;place-items:center;background:#fff;color:var(--navy);border-radius:10px;font-size:20px}.art-row small{display:block;color:#dbeafe}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:34px 0 16px}.section-head h2{margin:0;font-size:23px;letter-spacing:-.5px}.section-head p{margin:4px 0 0;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px;box-shadow:0 2px 8px rgba(15,23,42,.025)}.subject-icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:23px;margin-bottom:12px}.physics{background:#dbeafe}.chem{background:#dcfce7}.math{background:#f3e8ff}.card h3{margin:0 0 5px}.card p{margin:0;color:var(--muted);font-size:13px}.card button{margin-top:15px}
+.tools{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;margin-top:18px}.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}.panel h3{margin:0 0 5px}.muted{color:var(--muted);font-size:13px;margin:0 0 15px}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 6px}input,select,textarea{width:100%;border:1px solid #cbd5e1;border-radius:10px;padding:11px 12px;font:inherit;background:#fff;color:var(--ink)}textarea{min-height:100px;resize:vertical}input:focus,select:focus,textarea:focus{outline:3px solid #dbeafe;border-color:var(--blue)}
+.answer{margin-top:13px;background:#f1f5f9;border-radius:12px;padding:13px;white-space:pre-wrap;min-height:52px;font-size:14px}.notice{font-size:12px;color:var(--muted);margin-top:9px}
+.quiz-option{display:block;width:100%;text-align:left;margin:8px 0;padding:11px 12px;background:#fff;border:1px solid var(--line);border-radius:10px;cursor:pointer}.quiz-option:hover{border-color:var(--blue);background:var(--pale)}.quiz-option:disabled{cursor:default}.correct{border-color:#16a34a!important;background:#f0fdf4!important}.wrong{border-color:#dc2626!important;background:#fef2f2!important}
+footer{border-top:1px solid var(--line);padding:22px;text-align:center;color:var(--muted);font-size:13px;background:#fff}
+@media(max-width:760px){nav{gap:10px}nav a{font-size:12px}.hero{grid-template-columns:1fr;padding:28px}.hero-art{min-height:0}.grid,.tools{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}}
+@media(max-width:480px){.nav{padding:12px 15px}nav a:nth-child(2),nav a:nth-child(3){display:none}main{padding:18px 15px 40px}.hero h1{font-size:35px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">JEE <span>KNOWLEDGE</span></div><nav><a href="#subjects">Subjects</a><a href="#tutor">AI Tutor</a><a href="#practice">Practice</a><span class="pill">100% FREE</span></nav></div></header>
+<main>
+<section class="hero">
+ <div><div class="eyebrow">A smarter way to prepare</div><h1>Understand concepts.<br>Build confidence.</h1><p>Your free JEE learning space for Physics, Chemistry and Mathematics. Explore topics, ask questions and practise one step at a time.</p><div class="hero-actions"><button class="btn light" onclick="document.querySelector('#subjects').scrollIntoView({behavior:'smooth'})">Explore subjects</button><button class="btn" style="background:transparent;color:white;border:1px solid #9bb9dc" onclick="document.querySelector('#tutor').scrollIntoView({behavior:'smooth'})">Try study helper ↓</button></div></div>
+ <div class="hero-art"><div class="art-row"><div class="art-icon">⚛️</div><div><b>Learn concepts</b><small>Clear explanations, step by step</small></div></div><div class="art-row"><div class="art-icon">🧠</div><div><b>Practise smarter</b><small>Short questions with feedback</small></div></div><div class="art-row"><div class="art-icon">📈</div><div><b>Keep improving</b><small>Build a consistent study habit</small></div></div></div>
+</section>
+<div class="section-head" id="subjects"><div><h2>Explore your subjects</h2><p>Choose a subject to get started.</p></div></div>
+<section class="grid">
+ <article class="card"><div class="subject-icon physics">⚛️</div><h3>Physics</h3><p>Mechanics, electricity, optics and more.</p><button class="btn outline" onclick="setSubject('Physics')">Study Physics</button></article>
+ <article class="card"><div class="subject-icon chem">🧪</div><h3>Chemistry</h3><p>Physical, Organic and Inorganic Chemistry.</p><button class="btn outline" onclick="setSubject('Chemistry')">Study Chemistry</button></article>
+ <article class="card"><div class="subject-icon math">📐</div><h3>Mathematics</h3><p>Algebra, calculus, coordinate geometry and more.</p><button class="btn outline" onclick="setSubject('Mathematics')">Study Mathematics</button></article>
+</section>
+<section class="tools">
+ <div class="panel" id="tutor"><h3>🤖 AI Study Helper</h3><p class="muted">Ask a JEE question or enter a concept you want explained.</p>
+  <label for="subject">Subject</label><select id="subject"><option>Physics</option><option>Chemistry</option><option>Mathematics</option></select>
+  <label for="question">Your question</label><textarea id="question" placeholder="Example: Explain Newton's second law with a simple example."></textarea>
+  <button class="btn primary" onclick="answerQuestion()">Get explanation</button>
+  <div class="answer" id="answer" aria-live="polite">Your study-helper response will appear here.</div>
+  <p class="notice">Prototype note: this demo uses built-in sample guidance, not a live AI model. A secure AI backend is needed for real AI answers.</p>
+ </div>
+ <div class="panel" id="practice"><h3>✍️ Quick practice</h3><p class="muted">Try a sample JEE-style concept check.</p>
+  <b id="quiz-question">A body starts from rest and accelerates uniformly. Which equation gives its velocity after time t?</b>
+  <div id="options">
+   <button class="quiz-option" onclick="checkAnswer(this,false)">v = u − at</button>
+   <button class="quiz-option" onclick="checkAnswer(this,true)">v = u + at</button>
+   <button class="quiz-option" onclick="checkAnswer(this,false)">v = u + 2at</button>
+   <button class="quiz-option" onclick="checkAnswer(this,false)">v = at²</button>
+  </div>
+  <div class="answer" id="quiz-feedback" aria-live="polite">Choose an answer to see feedback.</div>
+  <button class="btn outline" onclick="resetQuiz()">Try again</button>
+ </div>
+</section>
+<section class="panel" style="margin-top:18px"><h3>Our promise</h3><p class="muted" style="margin:7px 0 0">JEE KNOWLEDGE is designed around accessible learning. The platform concept is free to use. Always verify important exam information with official NTA/JEE sources.</p></section>
+</main>
+<footer>© 2026 JEE KNOWLEDGE · Learn freely. Practise consistently.</footer>
+<script>
+function setSubject(s){document.getElementById('subject').value=s;document.getElementById('tutor').scrollIntoView({behavior:'smooth'});document.getElementById('question').focus()}
+function answerQuestion(){
+ const s=document.getElementById('subject').value,q=document.getElementById('question').value.trim(),out=document.getElementById('answer');
+ if(!q){out.textContent='Please type a question first.';return}
+ const lower=q.toLowerCase();
+ let tip='';
+ if(s==='Physics'){
+  if(lower.includes('newton')||lower.includes('force'))tip='Start with Newton’s second law: the net force on an object equals mass × acceleration (F = ma).\\n\\nSteps:\\n1. Identify the object and forces acting on it.\\n2. Choose a positive direction.\\n3. Find the net force along that direction.\\n4. Apply ΣF = ma.\\n\\nExample: A net force of 10 N on a 2 kg object gives a = 10/2 = 5 m/s².';
+  else tip='For a Physics question, first write the known quantities, convert them to SI units, draw a simple diagram if useful, and identify the governing law or equation. Then substitute values carefully and check the units.';
+ }else if(s==='Chemistry'){
+  if(lower.includes('mole'))tip='The mole connects the number of particles to the amount of substance. Use n = m/M, where n is moles, m is mass in grams and M is molar mass in g mol⁻¹. You can also use N = n × Nₐ to find the number of particles.';
+  else tip='In Chemistry, identify the topic first (Physical, Organic or Inorganic). Write the relevant definition, law or reaction pattern, then track units, charges and atom balance carefully.';
+ }else{
+  if(lower.includes('quadratic'))tip='A quadratic equation has the form ax² + bx + c = 0, with a ≠ 0. Its roots are x = [−b ± √(b²−4ac)]/(2a). The discriminant D = b²−4ac tells you the nature of the roots.';
+  else tip='For a Mathematics problem, write what is given and what must be found. Identify the relevant identity, theorem or formula, simplify one step at a time, and check your final result by substitution when possible.';
+ }
+ out.textContent='Study guidance for: '+s+'\\n\\n'+tip+'\\n\\nYour question: '+q+'\\n\\nThis is a starter demo, not a live AI-generated solution.';
+}
+function checkAnswer(btn,correct){const opts=document.querySelectorAll('.quiz-option');opts.forEach(b=>b.disabled=true);btn.classList.add(correct?'correct':'wrong');document.getElementById('quiz-feedback').textContent=correct?'Correct! For constant acceleration, v = u + at. Since the body starts from rest, u = 0, so v = at.':'Not quite. Remember the first equation of motion: v = u + at. Try again to reinforce it.'}
+function resetQuiz(){document.querySelectorAll('.quiz-option').forEach(b=>{b.disabled=false;b.classList.remove('correct','wrong')});document.getElementById('quiz-feedback').textContent='Choose an answer to see feedback.'}
+</script>
+</body></html>
